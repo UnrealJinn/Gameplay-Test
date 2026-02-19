@@ -6,14 +6,33 @@
 #include "Abilities/GameplayAbility.h"
 #include "TDWGameplayAbility.generated.h"
 
-/**
- * Base Gameplay Ability class for TDW ARPG
- * All custom abilities should inherit from this class
- * Provides common functionality and helper methods
- */
 UCLASS()
 class TDW_GASTEST_API UTDWGameplayAbility : public UGameplayAbility
 {
 	GENERATED_BODY()
 
+public:
+	UTDWGameplayAbility();
+
+	UPROPERTY(BlueprintReadOnly, EditAnywhere, Category = "Ability")
+	int32 InputID;
+	
+	UPROPERTY(BlueprintReadOnly, EditAnywhere, Category = "Ability")
+	bool bActivateOnInput;
+
+	UFUNCTION(BlueprintCallable, Category = "Ability")
+	class ACharacter* GetCharacterFromActorInfo() const;
+	
+	UFUNCTION(BlueprintCallable, Category = "Ability")
+	AController* GetControllerFromActorInfo() const;
+	
+	UFUNCTION(BlueprintCallable, Category = "Ability")
+	class UTDWAbilitySystemComponent* GetTDWAbilitySystemComponentFromActorInfo() const;
+
+	UFUNCTION(BlueprintCallable, Category = "Ability")
+	class UTDWAttributeSet* GetAttributeSetFromActorInfo() const;
+
+protected:
+	
+	virtual void OnAvatarSet(const FGameplayAbilityActorInfo* ActorInfo, const FGameplayAbilitySpec& Spec) override;
 };

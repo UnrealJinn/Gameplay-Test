@@ -14,14 +14,46 @@
 	GAMEPLAYATTRIBUTE_VALUE_SETTER(PropertyName) \
 	GAMEPLAYATTRIBUTE_VALUE_INITTER(PropertyName)
 
-/**
- * Attribute Set for TDW ARPG
- * Contains core attributes: Health, Mana, AttackSpeed
- * All attributes are replicated and clamped appropriately
- */
 UCLASS()
 class TDW_GASTEST_API UTDWAttributeSet : public UAttributeSet
 {
 	GENERATED_BODY()
 
+public:
+	UTDWAttributeSet();
+
+	virtual void PreAttributeChange(const FGameplayAttribute& Attribute, float& NewValue) override;
+	virtual void PostGameplayEffectExecute(const FGameplayEffectModCallbackData& Data) override;
+	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+
+	UPROPERTY(BlueprintReadOnly, Category = "Attributes|Health")
+	FGameplayAttributeData Health;
+	ATTRIBUTE_ACCESSORS(UTDWAttributeSet, Health)
+	
+	UPROPERTY(BlueprintReadOnly, Category = "Attributes|Health")
+	FGameplayAttributeData MaxHealth;
+	ATTRIBUTE_ACCESSORS(UTDWAttributeSet, MaxHealth)
+
+	UPROPERTY(BlueprintReadOnly, Category = "Attributes|Mana")
+	FGameplayAttributeData Mana;
+	ATTRIBUTE_ACCESSORS(UTDWAttributeSet, Mana)
+
+	UPROPERTY(BlueprintReadOnly, Category = "Attributes|Mana")
+	FGameplayAttributeData MaxMana;
+	ATTRIBUTE_ACCESSORS(UTDWAttributeSet, MaxMana)
+	
+	UPROPERTY(BlueprintReadOnly, Category = "Attributes|Combat")
+	FGameplayAttributeData AttackSpeed;
+	ATTRIBUTE_ACCESSORS(UTDWAttributeSet, AttackSpeed)
+
+	UPROPERTY(BlueprintReadOnly, Category = "Attributes|Meta")
+	FGameplayAttributeData Damage;
+	ATTRIBUTE_ACCESSORS(UTDWAttributeSet, Damage)
+
+protected:
+	
+
+	void AdjustAttributeForMaxChange(FGameplayAttributeData& AffectedAttribute, 
+		const FGameplayAttributeData& MaxAttribute, float NewMaxValue, 
+		const FGameplayAttribute& AffectedAttributeProperty);
 };

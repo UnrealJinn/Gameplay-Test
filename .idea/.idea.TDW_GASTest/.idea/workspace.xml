@@ -12,17 +12,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="66e2acc9-a151-42d9-807e-5a44c72d5913" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Config/DefaultEngine.ini" beforeDir="false" afterPath="$PROJECT_DIR$/Config/DefaultEngine.ini" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/TopDown/Maps/TopDownMap.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/TopDown/Maps/TopDownMap.umap" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.TDW_GASTest/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.TDW_GASTest/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/Abilities/GA_LeapSlam.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/Abilities/GA_LeapSlam.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/Characters/BP_TDWCharacter.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/Characters/BP_TDWCharacter.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/Characters/IMC_TDW.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/Characters/IMC_TDW.uasset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWAbilitySystemComponent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWAbilitySystemComponent.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWAttributeSet.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWAttributeSet.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWCharacter.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWCharacter.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWDummyEnemy.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWDummyEnemy.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWGameplayAbility.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWGameplayAbility.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWGameplayAbility_LeapSlam.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWGameplayAbility_LeapSlam.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/TDW_GASTest.Build.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/TDW_GASTest.Build.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TDW_GASTest.uproject" beforeDir="false" afterPath="$PROJECT_DIR$/TDW_GASTest.uproject" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWAbilitySystemComponent.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWAbilitySystemComponent.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWAttributeSet.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWAttributeSet.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWCharacter.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWCharacter.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWDummyEnemy.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWDummyEnemy.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWGameplayAbility.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWGameplayAbility.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWGameplayAbility_LeapSlam.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/TDW_GASTest/Public/TDWGameplayAbility_LeapSlam.h" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,6 +41,16 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Core/Public/Containers/Array.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Core/Public/Delegates/DelegateAccessHandler.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Core/Public/Delegates/DelegateBase.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Core/Public/Delegates/DelegateInstancesImpl.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Core/Public/Delegates/DelegateSignatureImpl.inl" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Core/Public/Delegates/IDelegateInstance.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Core/Public/GenericPlatform/GenericPlatformMemory.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Engine/Classes/Engine/HitResult.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Engine/Public/TimerManager.h" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../UE_Versions/UE_5.5/Engine/Source/Runtime/Experimental/Chaos/Public/Chaos/Island/IslandManager.h" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWAbilitySystemComponent.cpp" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWAttributeSet.cpp" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Source/TDW_GASTest/Private/TDWCharacter.cpp" root0="FORCE_HIGHLIGHTING" />
@@ -61,7 +76,7 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
-    &quot;C/C++ Project.TDW_GASTest.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ Project.TDW_GASTest.executor&quot;: &quot;Debug&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
@@ -176,7 +191,9 @@
       <workItem from="1771334358216" duration="1008000" />
       <workItem from="1771335419710" duration="2317000" />
       <workItem from="1771388109553" duration="5279000" />
-      <workItem from="1771418131582" duration="66000" />
+      <workItem from="1771418131582" duration="984000" />
+      <workItem from="1771474721625" duration="13509000" />
+      <workItem from="1771494662837" duration="2753000" />
     </task>
     <servers />
   </component>
